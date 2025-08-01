@@ -1,0 +1,1 @@
+Dieses Wiki wird kontinuierlich gepflegt und aktualisiert. Bei Fragen oder Verbesserungsvorschlägen erstellen Sie bitte ein GitHub Issue.
